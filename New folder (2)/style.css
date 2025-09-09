@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+nav{
+    background-color: chocolate;
+    width: 100%;
+    line-height: 50px;
+    display: flex;
+}
+ul{
+   
+    margin-left: 150px;
+    display: flex;
+}
+ul li{
+    
+    justify-content: space-between;
+    margin-left: 90px;
+}
+a{
+    color: aliceblue;
+    text-decoration: none;
+}
+.btn1{
+    width: 100px;
+    height: 30px;
+    margin: 15px;
+    margin-left: 100px;
+    border-radius: 15px;
+}
+.btn2{
+    width: 100px;
+    height: 30px;
+    margin: 15px;
+    border-radius: 15px;
+    margin-right: 20px;
+
+}
+div{
+    padding-left: 5%;
+}
